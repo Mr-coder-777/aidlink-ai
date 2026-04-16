@@ -9,7 +9,7 @@ AidLink is an AI-powered smart resource allocation platform that connects NGOs, 
 - Notifications and alerts
 
 ## 🌐 Live Demo
-https://aidlink-aitech.netlify.app
+https://aidlink-ai.netlify.app
 
 ## 🧠 AI Integration
 - Priority prediction
