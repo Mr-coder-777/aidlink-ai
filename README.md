@@ -1,16 +1,31 @@
-# React + Vite
+# AidLink 🌍
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AidLink is an AI-powered smart resource allocation platform that connects NGOs, volunteers, and resources in real-time.
 
-Currently, two official plugins are available:
+## 🚀 Features
+- Real-time request dashboard
+- AI-based smart matching
+- Volunteer tracking system
+- Notifications and alerts
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Live Demo
+https://aidlink-aitech.netlify.app
 
-## React Compiler
+## 🧠 AI Integration
+- Priority prediction
+- Resource matching
+- Location-based recommendations
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠 Tech Stack
+- React + Tailwind CSS
+- Netlify (Deployment)
 
-## Expanding the ESLint configuration
+## 🎯 Impact
+- Faster emergency response
+- Efficient resource usage
+- Reduced delays
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📌 Future Scope
+- Mobile app
+- Government integration
+- Advanced AI models
